@@ -1,0 +1,22 @@
+{
+    "project": "Explainable Diabetes Classification",
+    "dataset": "CDC Diabetes Health Indicators",
+    "uci_dataset_id": 891,
+    "target": "Diabetes_binary",
+    "target_mapping": {
+        "0": "No diabetes",
+        "1": "Prediabetes or diabetes"
+    },
+    "random_seed": 42,
+    "data_split": "70% Training, 15% Validation, 15% Testing",
+    "best_classical_model": "Random Forest",
+    "dataset_source": "CDC Diabetes Health Indicators",
+    "package_versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "scikit-learn": "1.6.1",
+        "joblib": "1.6.0",
+        "tensorflow": "2.22.0"
+    },
+    "notice": "Academic research only. Not a clinical diagnostic tool."
+}
