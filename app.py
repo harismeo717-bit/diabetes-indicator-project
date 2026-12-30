@@ -8,7 +8,7 @@ import streamlit as st
 import tensorflow as tf
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-ART = os.path.join(ROOT, "artifacts")
+ART = ROOT
 
 st.set_page_config(
     page_title="Diabetes Indicator Classification",
